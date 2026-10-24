@@ -1,2 +1,2 @@
 # TWiSTe
-Codes of a research project (TBF)
+Codes of a research project (TBD)
